@@ -120,7 +120,7 @@ class _TakePhotoScreenState extends State<TakePhotoScreen> {
   Widget build(BuildContext context) {
     if (!_isCameraInitialized) {
       return Scaffold(
-        appBar: AppBar(title: Text('Take Photo')),
+        appBar: AppBar(title: const Text('Take Photo')),
         body: const Center(child: CircularProgressIndicator()),
       );
     }
